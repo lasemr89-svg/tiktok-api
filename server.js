@@ -4,9 +4,7 @@ const cors = require("cors");
 const app = express();
 const PORT = process.env.PORT || 3000;
 
-const RAPIDAPI_KEY =
-  process.env.RAPIDAPI_KEY ||
-  "9ffb75fd1emsha99ed6b70d09dfap17055djsn1c230674c5b6";
+const RAPIDAPI_KEY = process.env.RAPIDAPI_KEY;
 const RAPIDAPI_HOST = "tiktok-video-no-watermark2.p.rapidapi.com";
 
 app.use(cors());

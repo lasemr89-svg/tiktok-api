@@ -8,7 +8,7 @@ const RAPIDAPI_KEY = process.env.RAPIDAPI_KEY;
 const RAPIDAPI_HOST = "tiktok-video-no-watermark2.p.rapidapi.com";
 
 app.use(cors());
-
+app.get("/", (req, res) => res.json({ status: "ok", endpoint: "/api/resolve" }));
 app.get("/api/resolve", async (req, res) => {
   const url = req.query.url;
   if (!url) {
